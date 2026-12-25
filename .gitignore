@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+.env*
+*.pptx
+*.docx
+*.xlsx
+*.pdf
+test-results/
+.claude/
+PROMPT.md

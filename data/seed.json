@@ -1,0 +1,1056 @@
+{
+  "meta": {
+    "notice": "Every company, person, show, contract and number in this file is invented for a product demo.",
+    "today": "2026-06-08",
+    "studio": "Juniper Vale Studios",
+    "series": "Fix It Twice",
+    "audienceBand": "1M to 5M",
+    "datesAreInclusive": true
+  },
+  "assets": [
+    {
+      "id": "s1e01",
+      "title": "Season 1, Episode 1",
+      "series": "fix-it-twice",
+      "season": 1,
+      "kind": "episode",
+      "seconds": 1560,
+      "releaseDate": "2024-09-10"
+    },
+    {
+      "id": "s1e02",
+      "title": "Season 1, Episode 2",
+      "series": "fix-it-twice",
+      "season": 1,
+      "kind": "episode",
+      "seconds": 1620,
+      "releaseDate": "2024-09-10"
+    },
+    {
+      "id": "s1e03",
+      "title": "Season 1, Episode 3",
+      "series": "fix-it-twice",
+      "season": 1,
+      "kind": "episode",
+      "seconds": 1680,
+      "releaseDate": "2024-09-10"
+    },
+    {
+      "id": "s1e04",
+      "title": "Season 1, Episode 4",
+      "series": "fix-it-twice",
+      "season": 1,
+      "kind": "episode",
+      "seconds": 1740,
+      "releaseDate": "2024-09-10"
+    },
+    {
+      "id": "s1e05",
+      "title": "Season 1, Episode 5",
+      "series": "fix-it-twice",
+      "season": 1,
+      "kind": "episode",
+      "seconds": 1800,
+      "releaseDate": "2024-09-10"
+    },
+    {
+      "id": "s1e06",
+      "title": "Season 1, Episode 6",
+      "series": "fix-it-twice",
+      "season": 1,
+      "kind": "episode",
+      "seconds": 1860,
+      "releaseDate": "2024-09-10"
+    },
+    {
+      "id": "s2e01",
+      "title": "Season 2, Episode 1",
+      "series": "fix-it-twice",
+      "season": 2,
+      "kind": "episode",
+      "seconds": 1560,
+      "releaseDate": "2025-09-09"
+    },
+    {
+      "id": "s2e02",
+      "title": "Season 2, Episode 2",
+      "series": "fix-it-twice",
+      "season": 2,
+      "kind": "episode",
+      "seconds": 1620,
+      "releaseDate": "2025-09-09"
+    },
+    {
+      "id": "s2e03",
+      "title": "Season 2, Episode 3",
+      "series": "fix-it-twice",
+      "season": 2,
+      "kind": "episode",
+      "seconds": 1680,
+      "releaseDate": "2025-09-09"
+    },
+    {
+      "id": "s2e04",
+      "title": "Season 2, Episode 4",
+      "series": "fix-it-twice",
+      "season": 2,
+      "kind": "episode",
+      "seconds": 1740,
+      "releaseDate": "2025-09-09"
+    },
+    {
+      "id": "s2e05",
+      "title": "Season 2, Episode 5",
+      "series": "fix-it-twice",
+      "season": 2,
+      "kind": "episode",
+      "seconds": 1800,
+      "releaseDate": "2025-09-09"
+    },
+    {
+      "id": "s2e06",
+      "title": "Season 2, Episode 6",
+      "series": "fix-it-twice",
+      "season": 2,
+      "kind": "episode",
+      "seconds": 1860,
+      "releaseDate": "2025-09-09"
+    },
+    {
+      "id": "s3e01",
+      "title": "Season 3, Episode 1",
+      "series": "fix-it-twice",
+      "season": 3,
+      "kind": "episode",
+      "seconds": 1560,
+      "releaseDate": "2026-07-15"
+    },
+    {
+      "id": "s3e02",
+      "title": "Season 3, Episode 2",
+      "series": "fix-it-twice",
+      "season": 3,
+      "kind": "episode",
+      "seconds": 1620,
+      "releaseDate": "2026-07-15"
+    },
+    {
+      "id": "s3e03",
+      "title": "Season 3, Episode 3",
+      "series": "fix-it-twice",
+      "season": 3,
+      "kind": "episode",
+      "seconds": 1680,
+      "releaseDate": "2026-07-15"
+    },
+    {
+      "id": "s3e04",
+      "title": "Season 3, Episode 4",
+      "series": "fix-it-twice",
+      "season": 3,
+      "kind": "episode",
+      "seconds": 1740,
+      "releaseDate": "2026-07-15"
+    },
+    {
+      "id": "s3e05",
+      "title": "Season 3, Episode 5",
+      "series": "fix-it-twice",
+      "season": 3,
+      "kind": "episode",
+      "seconds": 1800,
+      "releaseDate": "2026-07-15"
+    },
+    {
+      "id": "s3e06",
+      "title": "Season 3, Episode 6",
+      "series": "fix-it-twice",
+      "season": 3,
+      "kind": "episode",
+      "seconds": 1860,
+      "releaseDate": "2026-07-15"
+    },
+    {
+      "id": "s3-trailer",
+      "title": "Season 3 trailer",
+      "series": "fix-it-twice",
+      "season": 3,
+      "kind": "trailer",
+      "seconds": 95,
+      "releaseDate": "2026-07-01"
+    },
+    {
+      "id": "s3-clip-long",
+      "title": "Season 3 clip, the staircase rebuild",
+      "series": "fix-it-twice",
+      "season": 3,
+      "kind": "clip",
+      "seconds": 90,
+      "releaseDate": null
+    },
+    {
+      "id": "s3-clip-short",
+      "title": "Season 3 clip, the wrong drill bit",
+      "series": "fix-it-twice",
+      "season": 3,
+      "kind": "clip",
+      "seconds": 45,
+      "releaseDate": null
+    },
+    {
+      "id": "short-1",
+      "title": "Short, Kettle test",
+      "series": "fix-it-twice",
+      "season": null,
+      "kind": "short",
+      "seconds": 50,
+      "releaseDate": "2026-04-06"
+    },
+    {
+      "id": "short-2",
+      "title": "Short, Five-minute shelf",
+      "series": "fix-it-twice",
+      "season": null,
+      "kind": "short",
+      "seconds": 50,
+      "releaseDate": "2026-04-06"
+    },
+    {
+      "id": "short-3",
+      "title": "Short, Tea on the scaffold",
+      "series": "fix-it-twice",
+      "season": null,
+      "kind": "short",
+      "seconds": 50,
+      "releaseDate": "2026-04-06"
+    }
+  ],
+  "deals": [
+    {
+      "id": "porchlight-fast",
+      "name": "Back catalog FAST license",
+      "counterparty": "Porchlight TV",
+      "counterpartyType": "FAST channel",
+      "type": "catalog_license",
+      "status": "signed",
+      "signedOn": "2026-03-02",
+      "grants": [
+        {
+          "id": "porchlight-g1",
+          "media": [
+            "FAST"
+          ],
+          "territories": [
+            "US",
+            "CA"
+          ],
+          "scope": {
+            "series": "fix-it-twice",
+            "seasons": "all",
+            "kinds": [
+              "episode"
+            ]
+          },
+          "start": "2026-03-15",
+          "end": "2028-03-14",
+          "exclusivity": null,
+          "clauseId": "P2"
+        }
+      ],
+      "sponsorRights": [],
+      "obligations": [
+        {
+          "id": "porchlight-o1",
+          "label": "Deliver Season 2 captions",
+          "due": "2026-06-19",
+          "owner": "Production",
+          "clauseId": "P5",
+          "done": false
+        }
+      ],
+      "payments": [
+        {
+          "id": "porchlight-p1",
+          "label": "License fee, first half",
+          "amountCents": 6000000,
+          "due": "2026-03-31",
+          "status": "paid",
+          "clauseId": "P4"
+        },
+        {
+          "id": "porchlight-p2",
+          "label": "License fee, second half",
+          "amountCents": 6000000,
+          "due": "2026-09-30",
+          "status": "scheduled",
+          "clauseId": "P4"
+        }
+      ],
+      "contract": [
+        {
+          "id": "P1",
+          "heading": "Parties",
+          "text": "This License Agreement is between Juniper Vale Studios (Licensor) and Porchlight TV (Licensee), dated March 2, 2026."
+        },
+        {
+          "id": "P2",
+          "heading": "Grant of rights",
+          "text": "Licensor grants Licensee the non-exclusive right to exhibit all episodes of the series Fix It Twice on its free ad-supported streaming channels in the United States and Canada."
+        },
+        {
+          "id": "P3",
+          "heading": "Term",
+          "text": "The term begins March 15, 2026 and ends March 14, 2028."
+        },
+        {
+          "id": "P4",
+          "heading": "License fee",
+          "text": "Licensee will pay $120,000 in two equal installments due March 31, 2026 and September 30, 2026."
+        },
+        {
+          "id": "P5",
+          "heading": "Delivery",
+          "text": "Licensor will deliver caption files for Season 2 no later than June 19, 2026."
+        },
+        {
+          "id": "P6",
+          "heading": "Amendments",
+          "text": "This Agreement may be changed only by a written amendment signed by both parties."
+        }
+      ],
+      "extraction": [
+        {
+          "field": "grants.0.scope",
+          "label": "Content covered",
+          "value": "All episodes of Fix It Twice",
+          "clauseId": "P2",
+          "confidence": 0.71,
+          "note": "The clause says \"all episodes\" and does not limit it to seasons released before signing. Confirm whether new seasons are included."
+        },
+        {
+          "field": "grants.0.media",
+          "label": "Media",
+          "value": "FAST",
+          "clauseId": "P2",
+          "confidence": 0.98
+        },
+        {
+          "field": "grants.0.territories",
+          "label": "Territory",
+          "value": "United States, Canada",
+          "clauseId": "P2",
+          "confidence": 0.99
+        },
+        {
+          "field": "grants.0.exclusivity",
+          "label": "Exclusivity",
+          "value": "Non-exclusive",
+          "clauseId": "P2",
+          "confidence": 0.97
+        },
+        {
+          "field": "grants.0.term",
+          "label": "Term",
+          "value": "Mar 15, 2026 to Mar 14, 2028",
+          "clauseId": "P3",
+          "confidence": 0.99
+        },
+        {
+          "field": "payments",
+          "label": "Fee",
+          "value": "$120,000 in two installments",
+          "clauseId": "P4",
+          "confidence": 0.98
+        }
+      ]
+    },
+    {
+      "id": "vireo-s3",
+      "name": "Season 3 streamer license",
+      "counterparty": "Vireo",
+      "counterpartyType": "Streamer",
+      "type": "streamer_license",
+      "status": "draft",
+      "signedOn": null,
+      "grants": [
+        {
+          "id": "vireo-g1",
+          "media": [
+            "SVOD"
+          ],
+          "territories": [
+            "WW"
+          ],
+          "scope": {
+            "series": "fix-it-twice",
+            "seasons": [
+              3
+            ],
+            "kinds": [
+              "episode",
+              "clip"
+            ],
+            "minClipSeconds": 60
+          },
+          "start": "2026-07-15",
+          "end": "2028-07-14",
+          "exclusivity": {
+            "start": "2026-07-15",
+            "end": "2026-10-12",
+            "against": "ALL",
+            "clauseId": "V3"
+          },
+          "clauseId": "V2"
+        }
+      ],
+      "sponsorRights": [
+        {
+          "id": "vireo-s1",
+          "type": "prohibited",
+          "category": "energy_drink",
+          "scope": {
+            "series": "fix-it-twice",
+            "seasons": [
+              3
+            ],
+            "kinds": [
+              "episode",
+              "clip"
+            ],
+            "minClipSeconds": 60
+          },
+          "start": "2026-07-15",
+          "end": "2026-10-12",
+          "clauseId": "V4"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "vireo-o1",
+          "label": "Deliver Season 3 masters",
+          "due": "2026-07-01",
+          "owner": "Production",
+          "clauseId": "V5",
+          "done": false
+        }
+      ],
+      "payments": [
+        {
+          "id": "vireo-p1",
+          "label": "License fee on delivery",
+          "amountCents": 48000000,
+          "due": "2026-07-31",
+          "status": "not_signed",
+          "clauseId": "V6"
+        }
+      ],
+      "contract": [
+        {
+          "id": "V1",
+          "heading": "Parties",
+          "text": "This License Agreement is between Juniper Vale Studios (Licensor) and Vireo (Licensee). Draft of June 4, 2026."
+        },
+        {
+          "id": "V2",
+          "heading": "Grant of rights",
+          "text": "Licensor grants Licensee the right to stream Season 3 of Fix It Twice, including any excerpt of 60 seconds or longer, on its subscription service worldwide from July 15, 2026 to July 14, 2028."
+        },
+        {
+          "id": "V3",
+          "heading": "Exclusivity",
+          "text": "For 90 days from premiere on July 15, 2026, Licensor will not permit any other party to exhibit the licensed content in any media."
+        },
+        {
+          "id": "V4",
+          "heading": "Sponsor restrictions",
+          "text": "During the exclusivity period the licensed content may not carry sponsorship from the energy drink category."
+        },
+        {
+          "id": "V5",
+          "heading": "Delivery",
+          "text": "Licensor will deliver final masters of Season 3 by July 1, 2026."
+        },
+        {
+          "id": "V6",
+          "heading": "License fee",
+          "text": "Licensee will pay $480,000 by July 31, 2026. Licensee may withhold payment while Licensor is in breach of the exclusivity terms."
+        }
+      ],
+      "extraction": [
+        {
+          "field": "grants.0.scope",
+          "label": "Content covered",
+          "value": "Season 3 episodes, and excerpts of 60 seconds or longer",
+          "clauseId": "V2",
+          "confidence": 0.93
+        },
+        {
+          "field": "grants.0.media",
+          "label": "Media",
+          "value": "SVOD",
+          "clauseId": "V2",
+          "confidence": 0.98
+        },
+        {
+          "field": "grants.0.territories",
+          "label": "Territory",
+          "value": "Worldwide",
+          "clauseId": "V2",
+          "confidence": 0.99
+        },
+        {
+          "field": "grants.0.term",
+          "label": "Term",
+          "value": "Jul 15, 2026 to Jul 14, 2028",
+          "clauseId": "V2",
+          "confidence": 0.98
+        },
+        {
+          "field": "grants.0.exclusivity",
+          "label": "Exclusivity",
+          "value": "90 days from premiere, Jul 15 to Oct 12, 2026, all media",
+          "clauseId": "V3",
+          "confidence": 0.95
+        },
+        {
+          "field": "sponsorRights.0",
+          "label": "Sponsor carve-out",
+          "value": "No energy drink sponsors during exclusivity",
+          "clauseId": "V4",
+          "confidence": 0.68,
+          "note": "The clause covers the exclusivity period only. Confirm the restriction ends with it."
+        },
+        {
+          "field": "payments",
+          "label": "Fee",
+          "value": "$480,000 by Jul 31, 2026",
+          "clauseId": "V6",
+          "confidence": 0.97
+        }
+      ]
+    },
+    {
+      "id": "voltade-brand",
+      "name": "Energy drink partnership",
+      "counterparty": "Voltade",
+      "counterpartyType": "Brand",
+      "type": "brand_integration",
+      "status": "signed",
+      "signedOn": "2026-04-14",
+      "grants": [],
+      "sponsorRights": [
+        {
+          "id": "voltade-s1",
+          "type": "granted",
+          "category": "energy_drink",
+          "scope": {
+            "series": "fix-it-twice",
+            "seasons": "all",
+            "kinds": [
+              "episode"
+            ]
+          },
+          "start": "2026-04-15",
+          "end": "2026-09-30",
+          "clauseId": "T2"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "voltade-o1",
+          "label": "Two sponsor reads in Season 3",
+          "due": "2026-08-31",
+          "owner": "Brand partnerships",
+          "clauseId": "T3",
+          "done": false
+        }
+      ],
+      "payments": [
+        {
+          "id": "voltade-p1",
+          "label": "Signing payment",
+          "amountCents": 4500000,
+          "due": "2026-05-15",
+          "status": "overdue",
+          "clauseId": "T4"
+        },
+        {
+          "id": "voltade-p2",
+          "label": "Final payment",
+          "amountCents": 4500000,
+          "due": "2026-09-15",
+          "status": "scheduled",
+          "clauseId": "T4"
+        }
+      ],
+      "contract": [
+        {
+          "id": "T1",
+          "heading": "Parties",
+          "text": "This Sponsorship Agreement is between Juniper Vale Studios (Studio) and Voltade (Sponsor), dated April 14, 2026."
+        },
+        {
+          "id": "T2",
+          "heading": "Category rights",
+          "text": "Sponsor is the exclusive energy drink sponsor of all episodes of Fix It Twice from April 15, 2026 through September 30, 2026."
+        },
+        {
+          "id": "T3",
+          "heading": "Deliverables",
+          "text": "Studio will include two sponsor reads in Season 3 no later than August 31, 2026."
+        },
+        {
+          "id": "T4",
+          "heading": "Fee",
+          "text": "Sponsor will pay $90,000, half by May 15, 2026 and half by September 15, 2026."
+        }
+      ],
+      "extraction": [
+        {
+          "field": "sponsorRights.0.category",
+          "label": "Category",
+          "value": "Energy drinks, exclusive",
+          "clauseId": "T2",
+          "confidence": 0.97
+        },
+        {
+          "field": "sponsorRights.0.scope",
+          "label": "Content covered",
+          "value": "All episodes of Fix It Twice",
+          "clauseId": "T2",
+          "confidence": 0.74,
+          "note": "\"All episodes\" includes Season 3. Confirm that is what was agreed."
+        },
+        {
+          "field": "sponsorRights.0.term",
+          "label": "Term",
+          "value": "Apr 15 to Sep 30, 2026",
+          "clauseId": "T2",
+          "confidence": 0.98
+        },
+        {
+          "field": "payments",
+          "label": "Fee",
+          "value": "$90,000 in two installments",
+          "clauseId": "T4",
+          "confidence": 0.98
+        }
+      ]
+    },
+    {
+      "id": "openview-window",
+      "name": "Season 3 trailer window",
+      "counterparty": "Openview",
+      "counterpartyType": "Video platform",
+      "type": "platform_window",
+      "status": "signed",
+      "signedOn": "2026-05-20",
+      "grants": [
+        {
+          "id": "openview-g1",
+          "media": [
+            "VIDEO_PLATFORM"
+          ],
+          "territories": [
+            "WW"
+          ],
+          "scope": {
+            "series": "fix-it-twice",
+            "seasons": [
+              3
+            ],
+            "kinds": [
+              "trailer"
+            ]
+          },
+          "start": "2026-07-01",
+          "end": "2026-07-14",
+          "exclusivity": {
+            "start": "2026-07-01",
+            "end": "2026-07-14",
+            "against": "ALL",
+            "clauseId": "O2"
+          },
+          "clauseId": "O2"
+        }
+      ],
+      "sponsorRights": [],
+      "obligations": [
+        {
+          "id": "openview-o1",
+          "label": "Upload Season 3 trailer",
+          "due": "2026-07-01",
+          "owner": "Production",
+          "clauseId": "O2",
+          "done": false
+        }
+      ],
+      "payments": [
+        {
+          "id": "openview-p1",
+          "label": "Window fee",
+          "amountCents": 2500000,
+          "due": "2026-07-15",
+          "status": "scheduled",
+          "clauseId": "O3"
+        }
+      ],
+      "contract": [],
+      "extraction": []
+    },
+    {
+      "id": "brightkettle-shorts",
+      "name": "Shorts usage rights",
+      "counterparty": "Brightkettle",
+      "counterpartyType": "Brand",
+      "type": "brand_usage",
+      "status": "signed",
+      "signedOn": "2026-04-01",
+      "grants": [
+        {
+          "id": "brightkettle-g1",
+          "media": [
+            "BRAND_SOCIAL"
+          ],
+          "territories": [
+            "US"
+          ],
+          "scope": {
+            "series": "fix-it-twice",
+            "seasons": "all",
+            "kinds": [
+              "short"
+            ]
+          },
+          "start": "2026-04-06",
+          "end": "2027-03-31",
+          "exclusivity": null,
+          "clauseId": "B2"
+        }
+      ],
+      "sponsorRights": [],
+      "obligations": [
+        {
+          "id": "brightkettle-o1",
+          "label": "Send campaign performance report",
+          "due": "2026-07-06",
+          "owner": "Brand partnerships",
+          "clauseId": "B4",
+          "done": false
+        }
+      ],
+      "payments": [
+        {
+          "id": "brightkettle-p1",
+          "label": "Campaign fee",
+          "amountCents": 3200000,
+          "due": "2026-05-01",
+          "status": "paid",
+          "clauseId": "B3"
+        }
+      ],
+      "contract": [],
+      "extraction": []
+    },
+    {
+      "id": "skylark-inflight",
+      "name": "Season 1 inflight license",
+      "counterparty": "Skylark Air",
+      "counterpartyType": "Airline",
+      "type": "catalog_license",
+      "status": "signed",
+      "signedOn": "2025-07-18",
+      "grants": [
+        {
+          "id": "skylark-g1",
+          "media": [
+            "INFLIGHT"
+          ],
+          "territories": [
+            "WW"
+          ],
+          "scope": {
+            "series": "fix-it-twice",
+            "seasons": [
+              1
+            ],
+            "kinds": [
+              "episode"
+            ]
+          },
+          "start": "2025-08-01",
+          "end": "2026-07-31",
+          "exclusivity": null,
+          "clauseId": "S2"
+        }
+      ],
+      "sponsorRights": [],
+      "obligations": [],
+      "payments": [
+        {
+          "id": "skylark-p1",
+          "label": "License fee",
+          "amountCents": 1800000,
+          "due": "2025-08-31",
+          "status": "paid",
+          "clauseId": "S3"
+        }
+      ],
+      "contract": [],
+      "extraction": []
+    }
+  ],
+  "publications": [
+    {
+      "id": "pub-1",
+      "title": "Post staircase clip",
+      "assetId": "s3-clip-long",
+      "media": "VIDEO_PLATFORM",
+      "territories": [
+        "WW"
+      ],
+      "date": "2026-07-20",
+      "sponsorCategory": null,
+      "usesRightsFrom": null
+    },
+    {
+      "id": "pub-2",
+      "title": "Post drill bit clip",
+      "assetId": "s3-clip-short",
+      "media": "VIDEO_PLATFORM",
+      "territories": [
+        "WW"
+      ],
+      "date": "2026-07-20",
+      "sponsorCategory": null,
+      "usesRightsFrom": null
+    },
+    {
+      "id": "pub-3",
+      "title": "Brightkettle repost of Kettle test",
+      "assetId": "short-1",
+      "media": "BRAND_SOCIAL",
+      "territories": [
+        "US"
+      ],
+      "date": "2027-04-10",
+      "sponsorCategory": null,
+      "usesRightsFrom": "brightkettle-shorts"
+    },
+    {
+      "id": "pub-4",
+      "title": "Season 3 premiere with Voltade read",
+      "assetId": "s3e01",
+      "media": "SVOD",
+      "territories": [
+        "WW"
+      ],
+      "date": "2026-07-15",
+      "sponsorCategory": "energy_drink",
+      "usesRightsFrom": "vireo-s3"
+    }
+  ],
+  "comparables": [
+    {
+      "id": "cmp-01",
+      "dealType": "streamer_license",
+      "format": "longform",
+      "audienceBand": "1M to 5M",
+      "exclusivityDays": 30,
+      "holdbackDays": 0,
+      "feePerEpisodeUsd": 42000
+    },
+    {
+      "id": "cmp-02",
+      "dealType": "streamer_license",
+      "format": "longform",
+      "audienceBand": "1M to 5M",
+      "exclusivityDays": 45,
+      "holdbackDays": 30,
+      "feePerEpisodeUsd": 50000
+    },
+    {
+      "id": "cmp-03",
+      "dealType": "streamer_license",
+      "format": "longform",
+      "audienceBand": "1M to 5M",
+      "exclusivityDays": 60,
+      "holdbackDays": 30,
+      "feePerEpisodeUsd": 55000
+    },
+    {
+      "id": "cmp-04",
+      "dealType": "streamer_license",
+      "format": "longform",
+      "audienceBand": "1M to 5M",
+      "exclusivityDays": 30,
+      "holdbackDays": 30,
+      "feePerEpisodeUsd": 47000
+    },
+    {
+      "id": "cmp-05",
+      "dealType": "streamer_license",
+      "format": "longform",
+      "audienceBand": "1M to 5M",
+      "exclusivityDays": 45,
+      "holdbackDays": 60,
+      "feePerEpisodeUsd": 61000
+    },
+    {
+      "id": "cmp-06",
+      "dealType": "streamer_license",
+      "format": "longform",
+      "audienceBand": "1M to 5M",
+      "exclusivityDays": 60,
+      "holdbackDays": 60,
+      "feePerEpisodeUsd": 72000
+    },
+    {
+      "id": "cmp-07",
+      "dealType": "streamer_license",
+      "format": "longform",
+      "audienceBand": "1M to 5M",
+      "exclusivityDays": 30,
+      "holdbackDays": 0,
+      "feePerEpisodeUsd": 39000
+    },
+    {
+      "id": "cmp-08",
+      "dealType": "streamer_license",
+      "format": "longform",
+      "audienceBand": "1M to 5M",
+      "exclusivityDays": 75,
+      "holdbackDays": 60,
+      "feePerEpisodeUsd": 78000
+    },
+    {
+      "id": "cmp-09",
+      "dealType": "streamer_license",
+      "format": "longform",
+      "audienceBand": "1M to 5M",
+      "exclusivityDays": 45,
+      "holdbackDays": 30,
+      "feePerEpisodeUsd": 58000
+    },
+    {
+      "id": "cmp-10",
+      "dealType": "streamer_license",
+      "format": "longform",
+      "audienceBand": "5M to 20M",
+      "exclusivityDays": 90,
+      "holdbackDays": 60,
+      "feePerEpisodeUsd": 140000
+    },
+    {
+      "id": "cmp-11",
+      "dealType": "streamer_license",
+      "format": "longform",
+      "audienceBand": "5M to 20M",
+      "exclusivityDays": 60,
+      "holdbackDays": 60,
+      "feePerEpisodeUsd": 125000
+    },
+    {
+      "id": "cmp-12",
+      "dealType": "streamer_license",
+      "format": "longform",
+      "audienceBand": "5M to 20M",
+      "exclusivityDays": 45,
+      "holdbackDays": 30,
+      "feePerEpisodeUsd": 110000
+    },
+    {
+      "id": "cmp-13",
+      "dealType": "streamer_license",
+      "format": "shortform",
+      "audienceBand": "1M to 5M",
+      "exclusivityDays": 14,
+      "holdbackDays": 0,
+      "feePerEpisodeUsd": 6000
+    },
+    {
+      "id": "cmp-14",
+      "dealType": "streamer_license",
+      "format": "shortform",
+      "audienceBand": "1M to 5M",
+      "exclusivityDays": 7,
+      "holdbackDays": 0,
+      "feePerEpisodeUsd": 4500
+    }
+  ],
+  "amendments": [
+    {
+      "id": "amend-porchlight",
+      "dealId": "porchlight-fast",
+      "resolves": "EXCLUSIVITY_OVERLAP",
+      "label": "Limit the Porchlight license to Seasons 1 and 2",
+      "needsConsentFrom": "Porchlight TV",
+      "patch": {
+        "grants.0.scope.seasons": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "amend-voltade",
+      "dealId": "voltade-brand",
+      "resolves": "CATEGORY_CLASH",
+      "label": "Move Voltade off Season 3",
+      "needsConsentFrom": "Voltade",
+      "patch": {
+        "sponsorRights.0.scope.seasons": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "amend-vireo-carveout",
+      "dealId": "vireo-s3",
+      "resolves": "CATEGORY_CLASH",
+      "label": "Ask Vireo to start the energy drink restriction on October 1",
+      "needsConsentFrom": "Vireo",
+      "patch": {
+        "sponsorRights.0.start": "2026-10-01"
+      }
+    }
+  ],
+  "statement": {
+    "id": "s2-q2",
+    "title": "Season 2 collaborator statement, Q2 2026",
+    "revenue": [
+      {
+        "source": "Porchlight TV",
+        "amountCents": 4125050
+      },
+      {
+        "source": "Openview ad share",
+        "amountCents": 9860337
+      },
+      {
+        "source": "Merchandise",
+        "amountCents": 1210000
+      }
+    ],
+    "distributionFeeBps": 1000,
+    "unrecoupedCostCents": 2140000,
+    "participants": [
+      {
+        "name": "Rosalind Achebe",
+        "role": "Host",
+        "shareBps": 1250
+      },
+      {
+        "name": "Teodor Lindqvist",
+        "role": "Editor",
+        "shareBps": 500
+      },
+      {
+        "name": "Mina Farrow",
+        "role": "Composer",
+        "shareBps": 333
+      }
+    ]
+  }
+}
